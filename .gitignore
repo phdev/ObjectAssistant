@@ -1,0 +1,16 @@
+# Xcode
+build/
+DerivedData/
+*.xcuserdata
+*.xcworkspace/xcuserdata/
+xcuserdata/
+
+# Secrets
+ObjectAssistant/Secrets.plist
+
+# macOS
+.DS_Store
+
+# Swift Package Manager
+.build/
+.swiftpm/
